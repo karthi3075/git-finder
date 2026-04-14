@@ -1,9 +1,9 @@
-import Wisher from "./components/Wisher";
+import Home from "./components/Home";
 
 export default function App() {
 	return (
-		<div>
-			<Wisher/>
-		</div>
+		<>
+			<Home/>
+		</>
 	)
 }
