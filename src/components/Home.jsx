@@ -61,7 +61,7 @@ export default function Home() {
 
     return (
         <div className="bg-[#0D1117] max-w-screen min-h-screen flex justify-center py-20">
-            <div className="bg-gray-400 p-3 rounded h-fit">
+            <div className="bg-[#161B22] p-3 rounded h-fit">
                 <h1 className="font-bold text-2xl text-center mb-5 text-white">Search Git Account</h1>
                 <form className="relative h-fit rounded">
                     <input type="text" name="search" id="search" placeholder="Enter Git Id" className={`border-2 ${error&& "border-red-500"} outline-none rounded-md w-80 md:w-100  px-2 py-1 red-ring-400`} onChange={(event) => { setGitId(event.target.value) }} />
