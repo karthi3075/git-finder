@@ -60,7 +60,7 @@ export default function Home() {
     }
 
     return (
-        <div className="bg-gray-500 max-w-screen min-h-screen flex justify-center py-20">
+        <div className="bg-[#0D1117] max-w-screen min-h-screen flex justify-center py-20">
             <div className="bg-gray-400 p-3 rounded h-fit">
                 <h1 className="font-bold text-2xl text-center mb-5 text-white">Search Git Account</h1>
                 <form className="relative h-fit rounded">
@@ -70,7 +70,7 @@ export default function Home() {
 
                 {profile.avatar_url &&
                     <>
-                        <div className="flex justify-center">
+                        <div className="flex justify-center bg-[#21262D]">
                             <img src={profile.avatar_url} alt="avatar image" className="rounded mt-5 w-30" />
                         </div>
 
@@ -82,7 +82,7 @@ export default function Home() {
                         </div>
                         {repoData &&
                             repoData.map((repo,index)=>(
-                                <div key={index} className="flex justify-between p-2 bg-gray-300 my-1 rounded-md">
+                                <div key={index} className="flex justify-between p-2 bg-[#2262D] my-1 rounded-md">
                                     <p>{repo.name}</p>
                                     <a href={repo.svn_url}  className="text-blue-500">view repository</a>
                                 </div>
@@ -96,7 +96,7 @@ export default function Home() {
                                         <img src={data.avatar_url} width={20} alt="" />
                                         <p>{data.login}</p>
                                     </div>
-                                    <a href={`https://github.com/${data.login}`}  className="text-blue-500">view profile</a>
+                                    <a href={`https://github.com/${data.login}`}  className="text-[#58A6FF]">view profile</a>
                                 </div>
                             ))
                         }
@@ -108,7 +108,7 @@ export default function Home() {
                                         <img src={data.avatar_url} width={20} alt="" />
                                         <p>{data.login}</p>
                                     </div>
-                                    <a href={`https://github.com/${data.login}`}  className="text-blue-500">view profile</a>
+                                    <a href={`https://github.com/${data.login}`}  className="text-[#58A6FF]">view profile</a>
                                 </div>
                             ))
                         }
