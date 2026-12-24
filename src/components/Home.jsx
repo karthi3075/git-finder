@@ -65,7 +65,7 @@ export default function Home() {
                 <h1 className="font-bold text-2xl text-center mb-5 text-slate-50">Search Git Account</h1>
                 <form className="relative h-fit rounded">
                     <input type="text" name="search" id="search" placeholder="Enter Git Id" className={`border-2 ${error&& "border-red-500"} outline-none rounded-md w-80 md:w-100  px-2 py-1 red-ring-400 bg-slate-800 text-slate-300`} onChange={(event) => { setGitId(event.target.value) }} />
-                    <button className="absolute top-0 right-0 bottom-0 p-1 rounded-r-md px-3 bg-blue-500 cursor-pointer  overflow-hidden" onClick={handleSearch}>Search</button>
+                    <button className="absolute top-0 right-0 bottom-0 p-1 rounded-r-md px-3 bg-blue-600 cursor-pointer  overflow-hidden" onClick={handleSearch}>Search</button>
                 </form>
 
                 {profile.avatar_url &&
@@ -82,7 +82,7 @@ export default function Home() {
                         </div>
                         {repoData &&
                             repoData.map((repo,index)=>(
-                                <div key={index} className="flex justify-between p-2 bg-[#2262D] my-1 rounded-md">
+                                <div key={index} className="flex justify-between p-2 border border-slate-700 my-1 rounded-md">
                                     <p className="text-slate-300">{repo.name}</p>
                                     <a href={repo.svn_url}  className="text-blue-400">view repository</a>
                                 </div>
