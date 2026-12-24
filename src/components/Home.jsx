@@ -65,7 +65,7 @@ export default function Home() {
                 <h1 className="font-bold text-2xl text-center mb-5 text-slate-50">Search Git Account</h1>
                 <form className="relative h-fit rounded">
                     <input type="text" name="search" id="search" placeholder="Enter Git Id" className={`border-2 ${error&& "border-red-500"} outline-none rounded-md w-80 md:w-100  px-2 py-1 red-ring-400 bg-slate-800 text-slate-300`} onChange={(event) => { setGitId(event.target.value) }} />
-                    <button className="absolute top-0 right-0 bottom-0 p-1 rounded-r-md px-3 bg-blue-600 cursor-pointer  overflow-hidden" onClick={handleSearch}>Search</button>
+                    <button className="absolute top-0 right-0 bottom-0 p-1 rounded-r-md px-3 bg-blue-600 text-white cursor-pointer  overflow-hidden" onClick={handleSearch}>Search</button>
                 </form>
 
                 {profile.avatar_url &&
@@ -76,9 +76,9 @@ export default function Home() {
 
 
                         <div className="flex justify-center mt-5 mb-5 gap-1">
-                            <button className={`px-2 py-1 w-25 ${clicked=='repositories'?"bg-blue-500":"bg-blue-400"} cursor-pointer rounded-l-md`} onClick={loadRepositories}>Repositories <p>{repoCount}</p></button>
-                            <button className={`px-2 py-1 w-25 ${clicked=='followers'?"bg-blue-500":"bg-blue-400"} cursor-pointer`} onClick={loadFollowers}>Followers <p>{profile.followers}</p></button>
-                            <button className={`px-2 py-1 w-25 ${clicked=='followings'?"bg-blue-500":"bg-blue-400"} cursor-pointer rounded-r-md`} onClick={loadFollowings}>Follwings <p>{profile.following}</p></button>
+                            <button className={`px-2 py-1 w-25 ${clicked=='repositories'?"bg-blue-500":"bg-blue-400"} cursor-pointer text-white rounded-l-md`} onClick={loadRepositories}>Repositories <p>{repoCount}</p></button>
+                            <button className={`px-2 py-1 w-25 ${clicked=='followers'?"bg-blue-500":"bg-blue-400"} cursor-pointer text-white`} onClick={loadFollowers}>Followers <p>{profile.followers}</p></button>
+                            <button className={`px-2 py-1 w-25 ${clicked=='followings'?"bg-blue-500":"bg-blue-400"} cursor-pointer text-white rounded-r-md`} onClick={loadFollowings}>Follwings <p>{profile.following}</p></button>
                         </div>
                         {repoData &&
                             repoData.map((repo,index)=>(
@@ -94,7 +94,7 @@ export default function Home() {
                                 <div key={index} className="flex justify-between p-2 border border-slate-700 gap-2 my-1 rounded-md">
                                     <div className="flex gap-3">
                                         <img src={data.avatar_url} width={20} alt="" />
-                                        <p>{data.login}</p>
+                                        <p className="text-slate-300">{data.login}</p>
                                     </div>
                                     <a href={`https://github.com/${data.login}`}  className="text-blue-400">view profile</a>
                                 </div>
@@ -106,7 +106,7 @@ export default function Home() {
                                 <div key={index} className="flex justify-between p-2 gap-2 border border-slate-700 my-1 rounded-md">
                                     <div className="flex gap-3">
                                         <img src={data.avatar_url} width={20} alt="" />
-                                        <p>{data.login}</p>
+                                        <p  className="text-slate-300">{data.login}</p>
                                     </div>
                                     <a href={`https://github.com/${data.login}`}  className="text-blue-400">view profile</a>
                                 </div>
