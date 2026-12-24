@@ -60,17 +60,17 @@ export default function Home() {
     }
 
     return (
-        <div className="bg-[#0D1117] max-w-screen min-h-screen flex justify-center py-20">
-            <div className="bg-gray-400 p-3 rounded h-fit">
-                <h1 className="font-bold text-2xl text-center mb-5 text-white">Search Git Account</h1>
+        <div className="bg-slate-950 max-w-screen min-h-screen flex justify-center py-20">
+            <div className="bg-[#111C32] p-3 rounded h-fit">
+                <h1 className="font-bold text-2xl text-center mb-5 text-slate-50">Search Git Account</h1>
                 <form className="relative h-fit rounded">
-                    <input type="text" name="search" id="search" placeholder="Enter Git Id" className={`border-2 ${error&& "border-red-500"} outline-none rounded-md w-80 md:w-100  px-2 py-1 red-ring-400`} onChange={(event) => { setGitId(event.target.value) }} />
+                    <input type="text" name="search" id="search" placeholder="Enter Git Id" className={`border-2 ${error&& "border-red-500"} outline-none rounded-md w-80 md:w-100  px-2 py-1 red-ring-400 bg-slate-800`} onChange={(event) => { setGitId(event.target.value) }} />
                     <button className="absolute top-0 right-0 bottom-0 p-1 rounded-r-md px-3 bg-blue-500 cursor-pointer  overflow-hidden" onClick={handleSearch}>Search</button>
                 </form>
 
                 {profile.avatar_url &&
                     <>
-                        <div className="flex justify-center bg-[#21262D]">
+                        <div className="flex justify-center">
                             <img src={profile.avatar_url} alt="avatar image" className="rounded mt-5 w-30" />
                         </div>
 
@@ -83,8 +83,8 @@ export default function Home() {
                         {repoData &&
                             repoData.map((repo,index)=>(
                                 <div key={index} className="flex justify-between p-2 bg-[#2262D] my-1 rounded-md">
-                                    <p>{repo.name}</p>
-                                    <a href={repo.svn_url}  className="text-blue-500">view repository</a>
+                                    <p className="text-slate-300">{repo.name}</p>
+                                    <a href={repo.svn_url}  className="text-blue-400">view repository</a>
                                 </div>
                             ))
                         }
@@ -96,7 +96,7 @@ export default function Home() {
                                         <img src={data.avatar_url} width={20} alt="" />
                                         <p>{data.login}</p>
                                     </div>
-                                    <a href={`https://github.com/${data.login}`}  className="text-[#58A6FF]">view profile</a>
+                                    <a href={`https://github.com/${data.login}`}  className="text-blue-400">view profile</a>
                                 </div>
                             ))
                         }
@@ -108,7 +108,7 @@ export default function Home() {
                                         <img src={data.avatar_url} width={20} alt="" />
                                         <p>{data.login}</p>
                                     </div>
-                                    <a href={`https://github.com/${data.login}`}  className="text-[#58A6FF]">view profile</a>
+                                    <a href={`https://github.com/${data.login}`}  className="text-blue-400">view profile</a>
                                 </div>
                             ))
                         }
