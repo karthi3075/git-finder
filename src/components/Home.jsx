@@ -119,4 +119,4 @@ export default function Home() {
             </div>
         </div>
     )
-} make it better colors to view without changing any logic and code only change colors
+} 
