@@ -82,7 +82,7 @@ export default function Home() {
                         </div>
                         {repoData &&
                             repoData.map((repo,index)=>(
-                                <div key={index} className="flex justify-between p-2 border border-slate-700 my-1 rounded-md">
+                                <div key={index} className="flex justify-between p-2 border border-slate-700 gap-2 my-1 rounded-md">
                                     <p className="text-slate-300">{repo.name}</p>
                                     <a href={repo.svn_url}  className="text-blue-400">view repository</a>
                                 </div>
@@ -91,7 +91,7 @@ export default function Home() {
 
                         {followersData &&
                             followersData.map((data,index)=>(
-                                <div key={index} className="flex justify-between p-2 bg-gray-300 my-1 rounded-md">
+                                <div key={index} className="flex justify-between p-2 border border-slate-700 gap-2 my-1 rounded-md">
                                     <div className="flex gap-3">
                                         <img src={data.avatar_url} width={20} alt="" />
                                         <p>{data.login}</p>
@@ -103,7 +103,7 @@ export default function Home() {
 
                         {followingsData &&
                             followingsData.map((data,index)=>(
-                                <div key={index} className="flex justify-between p-2 bg-gray-300 my-1 rounded-md">
+                                <div key={index} className="flex justify-between p-2 gap-2 border border-slate-700 my-1 rounded-md">
                                     <div className="flex gap-3">
                                         <img src={data.avatar_url} width={20} alt="" />
                                         <p>{data.login}</p>
